@@ -1,5 +1,5 @@
 # minecraft-console-edition
-PC compatible version of Minecraft Console Edition. In order the play the game...
+PC compatible version of Minecraft Console Edition. In order to play the game...
 
 1. Go to the **releases** tab
 2. Install the archived file (.7z)
